@@ -29,9 +29,15 @@ This page tracks side-by-side hardware behavior and visual comparisons between *
 ### Memory Usage (`8.0 GiB`)
 ![Ubuntu Memory Usage](../assets/ubuntu/ubuntu-memory.png)
 
-## macOS Ventura 13.7.8 Screenshots (`assets/macos/`)
+## macOS Ventura 13.7.8 Screenshots
 
-Capture in macOS (`Cmd + Shift + 3` or `4`, redacting any personal serials) and place them in `assets/macos/`:
-- `assets/macos/about-this-mac.png`
-- `assets/macos/wifi-bluetooth.png`
-- `assets/macos/activity-monitor.png`
+### Desktop & About This Mac (Serial Redacted)
+![macOS Desktop](../assets/macos/macos-desktop.jpg)
+
+### System Settings — About (Serial Redacted)
+![macOS About](../assets/macos/macos-about.png)
+
+### Activity Monitor — CPU, Memory & Network
+![macOS Activity Monitor CPU](../assets/macos/macos-activity-cpu.png)
+![macOS Activity Monitor Memory](../assets/macos/macos-activity-memory.png)
+![macOS Activity Monitor Network](../assets/macos/macos-activity-network.png)
