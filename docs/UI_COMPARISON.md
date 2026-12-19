@@ -1,8 +1,6 @@
 # UI Comparison: Ubuntu 26.04.1 LTS vs. macOS Ventura 13.7.8
 
-A visual side-by-side comparison of the **GNOME** desktop environment on **Ubuntu 26.04.1 LTS** and **Aqua / System Settings** on **macOS Ventura 13.7.8** running on the **HP Pavilion x360 14-dh1xxx**.
-
----
+A visual side-by-side comparison of **GNOME** on **Ubuntu 26.04.1 LTS** and **Aqua / System Settings** on **macOS Ventura 13.7.8** running on the **HP Pavilion x360 14-dh1xxx**.
 
 ## 1. Desktop & System About
 
@@ -13,33 +11,26 @@ A visual side-by-side comparison of the **GNOME** desktop environment on **Ubunt
   </tr>
   <tr>
     <td align="center">
-      <img src="../assets/macos/macos-about.png" alt="macOS System Settings About" />
+      <img src="../assets/macos/macos-about.png" width="420" alt="macOS System Settings About" />
     </td>
     <td align="center">
-      <img src="../assets/ubuntu/ubuntu-about.png" alt="Ubuntu Settings About" />
+      <img src="../assets/ubuntu/ubuntu-about.png" width="420" alt="Ubuntu Settings About" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <strong>macOS Desktop Overview</strong><br />
+      <strong>macOS Ventura Desktop Overview</strong><br /><br />
       <img src="../assets/macos/macos-desktop.jpg" width="760" alt="macOS Ventura Desktop" />
     </td>
   </tr>
 </table>
 
-<details>
-<summary><strong>UI &amp; Layout Notes — System Settings</strong> (click to expand)</summary>
-
 | Aspect | macOS Ventura 13.7.8 | Ubuntu 26.04.1 LTS |
 | :--- | :--- | :--- |
-| **Settings Layout** | Sidebar navigation + grouped dark cards (redesigned Ventura style) | Left sidebar + rounded light cards (GNOME Settings) |
-| **Window Controls** | Top-left traffic lights (Close, Minimize, Fullscreen) | Top-right circular buttons (Minimize, Maximize, Close) |
+| **Settings Layout** | Sidebar navigation + grouped dark cards | Left sidebar + rounded light cards (GNOME Settings) |
+| **Window Controls** | Top-left traffic lights | Top-right circular buttons |
 | **Device Identity** | `MacBook Pro` (`MacBookPro16,3` SMBIOS) | `HP Pavilion x360 Convertible 14-dh1xxx` |
-| **Graphics Display** | `Intel HD Graphics CFL CRB 1536 MB` | Hardware model &amp; processor (`Intel Core i5-10210U × 8`) |
-
-</details>
-
----
+| **Graphics Display** | `Intel HD Graphics CFL CRB 1536 MB` | `Intel Core i5-10210U × 8` |
 
 ## 2. CPU Monitoring
 
@@ -50,23 +41,18 @@ A visual side-by-side comparison of the **GNOME** desktop environment on **Ubunt
   </tr>
   <tr>
     <td align="center">
-      <img src="../assets/macos/macos-activity-cpu.png" alt="macOS Activity Monitor CPU" />
+      <img src="../assets/macos/macos-activity-cpu.png" width="420" alt="macOS Activity Monitor CPU" />
     </td>
     <td align="center">
-      <img src="../assets/ubuntu/ubuntu-cpu-usage.png" alt="Ubuntu CPU Usage" />
+      <img src="../assets/ubuntu/ubuntu-cpu-usage.png" width="420" alt="Ubuntu CPU Usage" />
     </td>
   </tr>
 </table>
 
-<details>
-<summary><strong>Ubuntu CPU Hardware Properties (<code>i5-10210U</code>)</strong> (click to expand)</summary>
-<br />
 <p align="center">
-  <img src="../assets/ubuntu/ubuntu-cpu-properties.png" alt="Ubuntu CPU Properties" />
+  <strong>Ubuntu CPU Hardware Properties (<code>i5-10210U</code>)</strong><br /><br />
+  <img src="../assets/ubuntu/ubuntu-cpu-properties.png" width="640" alt="Ubuntu CPU Properties" />
 </p>
-</details>
-
----
 
 ## 3. Memory Management
 
@@ -77,25 +63,18 @@ A visual side-by-side comparison of the **GNOME** desktop environment on **Ubunt
   </tr>
   <tr>
     <td align="center">
-      <img src="../assets/macos/macos-activity-memory.png" alt="macOS Activity Monitor Memory" />
+      <img src="../assets/macos/macos-activity-memory.png" width="420" alt="macOS Activity Monitor Memory" />
     </td>
     <td align="center">
-      <img src="../assets/ubuntu/ubuntu-memory.png" alt="Ubuntu Memory Usage" />
+      <img src="../assets/ubuntu/ubuntu-memory.png" width="420" alt="Ubuntu Memory Usage" />
     </td>
   </tr>
 </table>
 
-<details>
-<summary><strong>UI &amp; Telemetry Notes — Memory</strong> (click to expand)</summary>
-
 | Metric | macOS Ventura 13.7.8 | Ubuntu 26.04.1 LTS |
 | :--- | :--- | :--- |
 | **Physical RAM** | `8.00 GB` (`2667 MHz DDR4`) | `8.0 GiB` |
-| **Visual Indicator** | Bottom **Memory Pressure** live graph + App/Wired/Compressed breakdown | Live **Memory** &amp; **Swap** history line charts |
-
-</details>
-
----
+| **Visual Indicator** | Live **Memory Pressure** graph + App/Wired/Compressed breakdown | Live **Memory** &amp; **Swap** history line charts |
 
 ## 4. Network & Storage Views
 
@@ -106,14 +85,12 @@ A visual side-by-side comparison of the **GNOME** desktop environment on **Ubunt
   </tr>
   <tr>
     <td align="center">
-      <img src="../assets/macos/macos-activity-network.png" alt="macOS Activity Monitor Network" />
+      <img src="../assets/macos/macos-activity-network.png" width="420" alt="macOS Activity Monitor Network" />
     </td>
     <td align="center">
-      <img src="../assets/ubuntu/ubuntu-disks.png" alt="Ubuntu Disks" />
+      <img src="../assets/ubuntu/ubuntu-disks.png" width="420" alt="Ubuntu Disks" />
     </td>
   </tr>
 </table>
-
----
 
 See also: [Hardware &amp; Screenshot Comparison](COMPARISON.md) &bull; [Back to README](../README.md)
