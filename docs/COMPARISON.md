@@ -14,16 +14,24 @@ This page tracks side-by-side hardware behavior and visual comparisons between *
 | **Trackpad (`SYNA328B`)** | `i2c_hid_acpi` | `VoodooI2C` + `VoodooI2CHID` (`-vi2c-force-polling`) |
 | **Audio (`ALC295`)** | `snd_hda_intel` | `AppleALC.kext` (`alcid=24`) |
 
-## Screenshot Slots
+## Ubuntu 26.04.1 LTS Screenshots
 
-### Ubuntu (`assets/ubuntu/`)
-GNOME Wayland blocks unprivileged CLI screenshot capture (`org.gnome.Shell.Screenshot AccessDenied`). Capture screenshots manually using `PrintScreen` and place them in `assets/ubuntu/`:
-- `assets/ubuntu/system-info.png`
-- `assets/ubuntu/disk-layout.png`
-- `assets/ubuntu/resource-usage.png`
+### System About
+![Ubuntu About](../assets/ubuntu/ubuntu-about.png)
 
-### macOS (`assets/macos/`)
-Capture in macOS (`Cmd + Shift + 3` or `4`) and place in `assets/macos/`:
+### Disk Partition Layout (Serial & UUID Redacted)
+![Ubuntu Disks](../assets/ubuntu/ubuntu-disks.png)
+
+### CPU Usage & Properties (`i5-10210U`)
+![Ubuntu CPU Usage](../assets/ubuntu/ubuntu-cpu-usage.png)
+![Ubuntu CPU Properties](../assets/ubuntu/ubuntu-cpu-properties.png)
+
+### Memory Usage (`8.0 GiB`)
+![Ubuntu Memory Usage](../assets/ubuntu/ubuntu-memory.png)
+
+## macOS Ventura 13.7.8 Screenshots (`assets/macos/`)
+
+Capture in macOS (`Cmd + Shift + 3` or `4`, redacting any personal serials) and place them in `assets/macos/`:
 - `assets/macos/about-this-mac.png`
 - `assets/macos/wifi-bluetooth.png`
 - `assets/macos/activity-monitor.png`
