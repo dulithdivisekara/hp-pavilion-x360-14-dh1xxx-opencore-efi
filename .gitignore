@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+opencore-*.txt
+*.bak
+.env
+*.pem
+*.key
+cookies.json
