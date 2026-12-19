@@ -21,7 +21,6 @@
 
 <p align="center">
   <a href="#overview">Overview</a> &bull;
-  <a href="#screenshots">Screenshots</a> &bull;
   <a href="#what-works">What Works</a> &bull;
   <a href="#how-it-boots">How It Boots</a> &bull;
   <a href="#folder-guide">Folder Guide</a> &bull;
@@ -31,7 +30,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/macos/macos-desktop.jpg" width="880" alt="macOS Ventura 13.7.8 Desktop on HP Pavilion x360 14-dh1xxx" />
+  <img src="assets/macos/macos-desktop.jpg" width="840" alt="macOS Ventura 13.7.8 Desktop on HP Pavilion x360 14-dh1xxx" />
 </p>
 
 ## Overview
@@ -40,65 +39,7 @@ This repository provides a complete, ready-to-use **OpenCore** setup for running
 
 If you are new to Hackintosh, you do not need to build drivers or write hardware patches from scratch. Everything required for daily use — including **Wi-Fi, Bluetooth audio, speakers, trackpad gestures, screen brightness keys, battery percentage, and the built-in webcam** — is already configured and tested. When you turn on the laptop, a graphical boot menu lets you pick between Ubuntu and macOS in seconds.
 
-All deep technical details (ACPI patches, driver versions, and troubleshooting notes) are kept in the [docs](docs/) folder so beginners can follow along without getting lost in jargon.
-
-## Screenshots
-
-<details open>
-<summary><strong>macOS Ventura 13.7.8 — System &amp; Activity Monitor</strong> (click to toggle)</summary>
-<br />
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <strong>System Settings &mdash; About</strong><br />
-      <img src="assets/macos/macos-about.png" alt="macOS About" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Activity Monitor &mdash; CPU</strong><br />
-      <img src="assets/macos/macos-activity-cpu.png" alt="macOS Activity Monitor CPU" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Activity Monitor &mdash; Memory</strong><br />
-      <img src="assets/macos/macos-activity-memory.png" alt="macOS Activity Monitor Memory" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Activity Monitor &mdash; Network</strong><br />
-      <img src="assets/macos/macos-activity-network.png" alt="macOS Activity Monitor Network" />
-    </td>
-  </tr>
-</table>
-
-</details>
-
-<details>
-<summary><strong>Ubuntu 26.04.1 LTS vs. macOS Ventura 13.7.8 — Side-by-Side Comparison</strong> (click to expand)</summary>
-<br />
-
-<table>
-  <tr>
-    <th width="50%">macOS Ventura 13.7.8</th>
-    <th width="50%">Ubuntu 26.04.1 LTS</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/macos/macos-about.png" alt="macOS About" /></td>
-    <td align="center"><img src="assets/ubuntu/ubuntu-about.png" alt="Ubuntu About" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/macos/macos-activity-cpu.png" alt="macOS CPU" /></td>
-    <td align="center"><img src="assets/ubuntu/ubuntu-cpu-usage.png" alt="Ubuntu CPU" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/macos/macos-activity-memory.png" alt="macOS Memory" /></td>
-    <td align="center"><img src="assets/ubuntu/ubuntu-memory.png" alt="Ubuntu Memory" /></td>
-  </tr>
-</table>
-
-See [docs/UI_COMPARISON.md](docs/UI_COMPARISON.md) for the side-by-side UI comparison and [docs/COMPARISON.md](docs/COMPARISON.md) for full hardware benchmarks.
-
-</details>
+All screenshots, side-by-side OS comparisons, and technical details live in the [docs](docs/) folder so this page stays clean and easy to follow.
 
 ## What Works
 
@@ -127,28 +68,13 @@ graph TD
 
 ## Folder Guide
 
-<details>
-<summary><strong>Browse Repository Tree</strong> (click to expand)</summary>
-
 ```text
 .
-├── EFI/                    # Ready-to-use OpenCore bootloader, drivers, and kexts
-├── acpi-source/            # Readable source files for the custom laptop hardware fixes
-├── docs/
-│   ├── INSTALLATION.md             # BIOS settings, creating the installer, and disk setup
-│   ├── DUAL_BOOT_OPENCANOPY.md     # Setting up the graphical Ubuntu + macOS switcher
-│   ├── ACPI_AND_KEXTS.md           # Full breakdown of every driver and upstream credit
-│   ├── POST_INSTALL.md             # Final sleep tweaks and terminal verification checks
-│   ├── COMPARISON.md               # Ubuntu vs. macOS hardware and benchmark comparison
-│   └── UI_COMPARISON.md            # Side-by-side macOS vs. Ubuntu UI comparison
-├── assets/                 # Logos and redacted comparison screenshots
-├── CODE_OF_CONDUCT.md
-├── CONTRIBUTING.md
-├── LICENSE
-└── SECURITY.md
+├── EFI/            # Ready-to-use OpenCore bootloader, drivers, and kexts
+├── acpi-source/    # Source files for custom laptop hardware patches
+├── docs/           # Installation, dual-boot, kext credits, and OS comparison guides
+└── assets/         # Logos and redacted Ubuntu / macOS comparison screenshots
 ```
-
-</details>
 
 ## Quick Start
 
@@ -158,24 +84,16 @@ graph TD
    cd hp-pavilion-x360-14-dh1xxx-opencore-efi
    ```
 2. Generate your own unique Mac serial numbers for `MacBookPro16,3` using [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) and add them under `PlatformInfo -> Generic` in `EFI/OC/config.plist`.
-3. Follow the guides in order:
-   - [docs/INSTALLATION.md](docs/INSTALLATION.md) — BIOS settings, recovery download, and disk setup
-   - [docs/DUAL_BOOT_OPENCANOPY.md](docs/DUAL_BOOT_OPENCANOPY.md) — Graphical dual-boot menu and automatic boot setup
-   - [docs/POST_INSTALL.md](docs/POST_INSTALL.md) — Sleep fixes and terminal verification checks
-
-<details>
-<summary><strong>Pre-Boot Checklist</strong> (click to verify before booting)</summary>
-
-- [ ] Secure Boot disabled in HP BIOS
-- [ ] `PlatformInfo -> Generic` populated with unique `GenSMBIOS` values (`MacBookPro16,3`)
-- [ ] Target macOS partition formatted as APFS on NVMe (or external USB enclosure)
-- [ ] `EFI/OC/config.plist` validated with `ocvalidate`
-
-</details>
+3. Follow the guides in [docs](docs/):
+   - [Installation Guide](docs/INSTALLATION.md) — BIOS settings, recovery download, and disk setup
+   - [Dual-Boot Switcher](docs/DUAL_BOOT_OPENCANOPY.md) — Graphical boot menu and automatic startup
+   - [Post-Install Guide](docs/POST_INSTALL.md) — Sleep fixes and verification checks
+   - [OS Comparison](docs/UI_COMPARISON.md) — Side-by-side macOS vs. Ubuntu screenshots and metrics
 
 ## Security and Privacy
 
 - All personal serial numbers, disk IDs, and debug logs are excluded or redacted from this repository and its screenshots.
+- Always generate your own SMBIOS serials before signing into Apple services.
 - Report any security or privacy concerns to `contact@dulith.me` (see [SECURITY.md](SECURITY.md)).
 
 ## License
