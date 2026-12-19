@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/hp-logo.png" width="96" alt="HP Logo" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/macos-ventura-logo.png" width="96" alt="macOS Ventura Logo" />
+</p>
+
 <h1 align="center">HP Pavilion x360 14-dh1xxx OpenCore EFI</h1>
 
 <p align="center">
