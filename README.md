@@ -97,7 +97,7 @@ It includes custom-compiled ACPI patches (`SSDT-EC`, `SSDT-USBX`, `SSDT-BKeyQ1CQ
   </tr>
 </table>
 
-See [docs/COMPARISON.md](docs/COMPARISON.md) for the full hardware &amp; screenshot breakdown (including Ubuntu disk layout and CPU properties).
+See [docs/UI_COMPARISON.md](docs/UI_COMPARISON.md) for the interactive side-by-side UI comparison, and [docs/COMPARISON.md](docs/COMPARISON.md) for the full hardware &amp; screenshot breakdown.
 
 </details>
 
@@ -149,7 +149,8 @@ graph TD
 │   ├── DUAL_BOOT_OPENCANOPY.md     # OpenCanopy, OpenLinuxBoot, ScanPolicy, and GRUB chainload
 │   ├── ACPI_AND_KEXTS.md           # SSDT breakdown and upstream kext credits
 │   ├── POST_INSTALL.md             # GenSMBIOS, pmset sleep fix, and boot-arg reference
-│   └── COMPARISON.md               # Ubuntu vs. macOS hardware and screenshot comparison
+│   ├── COMPARISON.md               # Ubuntu vs. macOS hardware and screenshot comparison
+│   └── UI_COMPARISON.md            # Side-by-side macOS vs. Ubuntu UI comparison
 ├── assets/
 │   ├── ubuntu/                     # Ubuntu comparison screenshots
 │   └── macos/                      # macOS desktop, about, and Activity Monitor screenshots
