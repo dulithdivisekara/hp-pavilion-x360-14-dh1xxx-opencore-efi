@@ -1812,7 +1812,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-wegnoegpu alcid=24</string>
+				<string>-wegnoegpu alcid=24 -vi2c-force-polling</string>
 				<key>csr-active-config</key>
 				<data>
 				AwgAAA==
